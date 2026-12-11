@@ -1,30 +1,30 @@
-# Generated from packaged SHA256SUMS; source commit d865780ad063d1d51d96de89260655081460e362.
+# Generated from packaged SHA256SUMS; source commit 4d5906591132d7e83c46074ba560c75533cc5f43.
 # The project owner selected Apache-2.0; LICENSE is included in release packages.
 class ZsxqBridgeDev < Formula
   desc "Local capability bridge for ZSXQ agents"
   homepage "https://github.com/unnoo/homebrew-tap"
-  version "0.1.16-dev"
+  version "0.1.17-dev"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/unnoo/homebrew-tap/releases/download/zsxq-bridge-v0.1.16-dev/zsxq-bridge_v0.1.16-dev_darwin_arm64.tar.gz"
-      sha256 "2241b7cd1dc5991b28f172df917ae17b4174525e19a030fb9fa2f4083007e9d1"
+      url "https://github.com/unnoo/homebrew-tap/releases/download/zsxq-bridge-v0.1.17-dev/zsxq-bridge_v0.1.17-dev_darwin_arm64.tar.gz"
+      sha256 "7b2b8ed7548fbe093f392004d38ac8fce6aae2583cd9b6a155c984fc7acc895e"
     end
     on_intel do
-      url "https://github.com/unnoo/homebrew-tap/releases/download/zsxq-bridge-v0.1.16-dev/zsxq-bridge_v0.1.16-dev_darwin_amd64.tar.gz"
-      sha256 "8a4f93be28899d5b6ccd957dcab56b25e28ee832b1730d2bfb8d3209c3b3844c"
+      url "https://github.com/unnoo/homebrew-tap/releases/download/zsxq-bridge-v0.1.17-dev/zsxq-bridge_v0.1.17-dev_darwin_amd64.tar.gz"
+      sha256 "a07d80900f26515b6ba77e372fb067e6aeb7a1176b55fb45b43c2b693ece4dc7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/unnoo/homebrew-tap/releases/download/zsxq-bridge-v0.1.16-dev/zsxq-bridge_v0.1.16-dev_linux_arm64.tar.gz"
-      sha256 "3486154c2d812e7066c76a5c6c4ee02a5a9fea8878eba99ab368af418b3b28c7"
+      url "https://github.com/unnoo/homebrew-tap/releases/download/zsxq-bridge-v0.1.17-dev/zsxq-bridge_v0.1.17-dev_linux_arm64.tar.gz"
+      sha256 "ba44561a8b439fc639085545bf9155cc2b1ee24413f159e64742afc6dad175f3"
     end
     on_intel do
-      url "https://github.com/unnoo/homebrew-tap/releases/download/zsxq-bridge-v0.1.16-dev/zsxq-bridge_v0.1.16-dev_linux_amd64.tar.gz"
-      sha256 "05463c08af5d7dd2769943432e0f2131fcce5b1c161e393fd3d288d9548d315c"
+      url "https://github.com/unnoo/homebrew-tap/releases/download/zsxq-bridge-v0.1.17-dev/zsxq-bridge_v0.1.17-dev_linux_amd64.tar.gz"
+      sha256 "2b386343f69b0ab7f7001f06660b2ca6cae465364ba0c394bd066645efba0c40"
     end
   end
 
@@ -40,7 +40,7 @@ class ZsxqBridgeDev < Formula
     info = JSON.parse(shell_output("#{bin}/zsxq-bridge-dev version --json"))
     assert_equal "v#{version}", info.fetch("version")
     assert_equal "test", info.fetch("environment")
-    assert_equal "d865780ad063d1d51d96de89260655081460e362", info.fetch("commit")
+    assert_equal "4d5906591132d7e83c46074ba560c75533cc5f43", info.fetch("commit")
     assert_equal false, info.fetch("dirty")
     assert_equal "git", info.fetch("provenance")
     assert_match "zsxq-bridge", shell_output("#{bin}/zsxq-bridge-dev --help")
